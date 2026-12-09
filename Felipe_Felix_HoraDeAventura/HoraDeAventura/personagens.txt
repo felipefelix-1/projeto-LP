@@ -1,0 +1,7 @@
+HEROI;Finn;Reino Doce;Esgrima e coragem;Espada de Raiz de Grama
+HEROI;Jake;Casa da Arvore;Corpo elastico;Viola
+HEROI;Princesa Jujuba;Reino Doce;Ciencia;Cientista maluca
+VILAO;Rei Gelado;Reino de Gelo;Magia do gelo;Capturar princesas
+VILAO;Lich;Terra de Ooo;Poder da morte;Destruir toda a vida
+CRIATURA;Marceline;Caverna;Voar e baixo-baixista;Rainha dos Vampiros
+CRIATURA;BMO;Casa da Arvore;Jogar videogames;Console vivo
